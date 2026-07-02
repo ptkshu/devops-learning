@@ -2,3 +2,4 @@
 this is first devop repository learning from git from scatch
 Adding line 1
 adding line 2
+Testing vim commit message
